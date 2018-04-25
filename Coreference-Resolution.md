@@ -1,5 +1,9 @@
 ## Simple Example
 
+Sentence "**My sister has a friend called John. Really, tell me more about him? She think he is so funny!**" taken from [Medium](https://medium.com/huggingface/state-of-the-art-neural-coreference-resolution-for-chatbots-3302365dcf30).
+
+![](https://github.com/Lynten/stanford-corenlp/blob/master/wiki/coref.png)
+
 ```python
 nlp = StanfordCoreNLP('G:\JavaLibraries\stanford-corenlp-full-2018-02-27')
 text = "My sister has a friend called John. Really, tell me more about him? She think he is so funny!"
